@@ -1,0 +1,158 @@
+/* ---------- COLORS AND FONTS ---------- */
+:root {
+  --background: #F7F3EC;   
+  --text: #1F1F1F;         
+  --accent: #B5532E;       
+  --sage: #8A9A7B;         
+  --sand: #E9E1D3;         
+  --muted: #5E5850;        
+}
+
+
+/* ---------- BASICS ---------- */
+* {
+  box-sizing: border-box;   /* padding does not make boxes wider */
+}
+
+html {
+  scroll-behavior: smooth;  /* menu links scroll smoothly */
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav a {
+  text-decoration: none;
+}
+
+/* ---------- BUTTONS ---------- */
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 2px solid var(--accent);
+  border-radius: 30px;
+  background: var(--accent);
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+
+.button.outline {            
+  background: transparent;
+  color: var(--text);
+  border-color: var(--text);
+}
+
+.button.small {
+  padding: 8px 16px;
+}
+
+/* On the nav, the small button keeps white text */
+.nav a.button {
+  color: white;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 { font-size: 3rem; margin: 0 0 16px; }
+h2 { font-size: 2.2rem; margin: 0 0 12px; }
+h3 { font-size: 1.4rem; margin: 0 0 8px; }
+
+a { color: var(--text); }
+
+/* Keeps content centered and not too wide */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.label {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.intro {
+  max-width: 600px;
+  color: var(--muted);
+}
+
+.small-text {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+
+
+/* ---------- HEADER ---------- */
+.header {
+  position: sticky;        /* stays at the top while scrolling */
+  top: 0;
+  z-index: 10;
+  background: var(--background);
+  border-bottom: 1px solid var(--sand);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ---------- PAGE SECTIONS ---------- */
+.section {
+  padding: 70px 0;
+}
+
+.section.gray { background: var(--sand); }
+
+.section.dark {
+  background: var(--text);
+  color: var(--background);
+}
+
+.hero {
+  padding-top: 90px;
+}
+
+.hero .button {
+  margin-top: 16px;
+  margin-right: 8px;
+}
+
+.facts {
+  padding-left: 20px;
+}
