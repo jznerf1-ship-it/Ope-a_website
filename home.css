@@ -1,0 +1,16 @@
+
+.hero h1 { font-size: 3.6rem; }
+.hero h1 em { color: var(--terracotta); }
+.hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+.hero-photo {
+    height: 420px;
+    border-radius: 12px;
+    background: linear-gradient(160deg, #c98a68, #B5532E 70%, #7d3a20)
+}
+
+@media (max-width: 800px) {
+  .hero h1 { font-size: 2.4rem; }
+  .hero-photo { height: 260px; }
+}
+

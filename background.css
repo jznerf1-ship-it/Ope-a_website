@@ -1,0 +1,131 @@
+:root {
+  --ivory: #F7F3EC;     
+  --charcoal: #1F1F1F;   
+  --terracotta: #B5532E; 
+  --sand: #E9E1D3;       
+  --sage: #8A9A7B;       
+}
+
+/* Page basics */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-family: Inter, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+h1 { font-size: 3rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.4rem; }
+
+p { margin: 0 0 16px; }
+a { color: var(--terracotta); }
+
+/* Centered content box and page sections */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+section { padding: 64px 0; }
+.sand { background: var(--sand); }
+.note { font-size: 0.9rem; color: #5b574f; }
+
+/* Two columns that stack on small screens */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+/* Top menu */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--ivory);
+  border-bottom: 1px solid var(--sand);
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  padding: 14px 0;
+}
+.logo {
+  margin-right: auto;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  text-decoration: none;
+}
+nav a.link {
+  color: var(--charcoal);
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a.link:hover,
+nav a.current { color: var(--terracotta); }
+
+/* Buttons */
+.button {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 2px solid var(--terracotta);
+  border-radius: 999px;
+  background: var(--terracotta);
+  color: white;
+  font: 600 1rem Inter, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button.outline {
+  background: transparent;
+  color: var(--charcoal);
+  border-color: var(--charcoal);
+}
+
+/* "Book a Shoot" button that stays on screen */
+.book-button {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+.photo {
+  display: flex;
+  align-items: flex-end;
+  height: 220px;
+  padding: 14px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 500;
+}
+
+
+@media (max-width: 800px) {
+  .two-columns { grid-template-columns: 1fr; }
+  h1 { font-size: 2.3rem; }
+  .logo { flex-basis: 100%; }
+}
