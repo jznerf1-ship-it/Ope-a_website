@@ -1,9 +1,22 @@
-
-
-
-
-
-@media (max-width: 800px) {
-  .hero h1 { font-size: 2.4rem; }
-  .hero-photo { height: 260px; }
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
 }
+.tier {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  background: var(--ivory);
+}
+.tier.popular { border-color: var(--terracotta); }
+.tier ul { flex: 1; margin: 0 0 24px; padding-left: 20px; }
+.price { margin: 8px 0 16px; font: 500 2.2rem 'Playfair Display', serif; }
+.price small { font: 400 0.9rem Inter, sans-serif; color: #5b574f; }
+
+/* FAQ */
+details { max-width: 720px; padding: 14px 0; border-bottom: 1px solid #b8b0a2; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 8px 0 0; }
