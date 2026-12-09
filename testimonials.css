@@ -1,2 +1,26 @@
 .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
 .review cite { display: block; margin-top: 10px; font-size: 0.9rem; font-style: normal; color: #5b574f; }
+
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.review cite {
+  display: block;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  font-style: normal;                
+  font-weight: 600;
+  color: var(--terracotta);
+}
+
