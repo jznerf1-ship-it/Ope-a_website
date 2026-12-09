@@ -18,15 +18,15 @@
 }
 
 .photo {
-  margin: 0;            /* figure has default margins */
-  height: auto;         /* the tile now grows to fit image + caption */
+  margin: 0;            
+  height: auto;         
   padding: 0;
 }
 
 .photo img {
   width: 100%;
-  height: 220px;        /* the height is now on the image, not the tile */
-  object-fit: cover;    /* crops to fill without stretching */
+  height: 220px;        
+  object-fit: cover;    
   border-radius: 10px;
   display: block;
 }
