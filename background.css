@@ -114,13 +114,7 @@ nav a.current { color: var(--terracotta); }
   gap: 14px;
 }
 .photo {
-  display: flex;
-  align-items: flex-end;
-  height: 220px;
-  padding: 14px;
-  border-radius: 10px;
-  color: white;
-  font-weight: 500;
+  margin: 0;
 }
 
 
