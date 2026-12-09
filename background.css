@@ -118,6 +118,23 @@ nav a.current { color: var(--terracotta); }
 }
 
 
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+.photo { margin: 0; }
+.photo img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+.photo figcaption {
+  margin-top: 8px;
+  font-weight: 500;
+}
+
 @media (max-width: 800px) {
   .two-columns { grid-template-columns: 1fr; }
   h1 { font-size: 2.3rem; }
